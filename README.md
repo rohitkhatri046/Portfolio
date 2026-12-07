@@ -13,4 +13,8 @@ Create a production build with `npm run build`.
 
 ## Deploy to GitHub Pages
 
-Push to `main` or `master` to trigger the workflow in `.github/workflows/deploy.yml`. It builds the site and publishes the `dist` directory to GitHub Pages. The workflow configures Pages automatically.
+In the repository settings, open **Pages** and set **Build and deployment → Source** to **GitHub Actions** once.
+
+After that, pushes to `main` or `master` trigger `.github/workflows/deploy.yml`. It builds the site and publishes the `dist` directory to GitHub Pages.
+
+For this repository, the published URL is `https://rohitkhatri046.github.io/Portfolio/`.
